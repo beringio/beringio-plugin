@@ -1,0 +1,31 @@
+{
+  "name": "beringio",
+  "displayName": "Beringio",
+  "version": "1.0.0",
+  "description": "A shared hub for teams where everyone works in their own AI: the team's decisions and glossary, a chat, a board, calls and apps.",
+  "author": {
+    "name": "Beringio",
+    "email": "hello@kiberberik.link"
+  },
+  "homepage": "https://beringio.com",
+  "repository": "https://github.com/kiberberik/beringio-plugin",
+  "license": "MIT",
+  "keywords": [
+    "beringio",
+    "mcp",
+    "team",
+    "collaboration",
+    "decisions",
+    "glossary",
+    "chat",
+    "whiteboard"
+  ],
+  "logo": "assets/logo.png",
+  "category": "productivity",
+  "tags": [
+    "beringio",
+    "mcp",
+    "team"
+  ],
+  "mcpServers": "./mcp.json"
+}

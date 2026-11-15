@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "beringio": {
+      "type": "http",
+      "url": "https://beringio.com/mcp"
+    }
+  }
+}
