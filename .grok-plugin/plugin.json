@@ -1,0 +1,20 @@
+{
+  "name": "beringio",
+  "version": "1.0.1",
+  "description": "Beringio for Grok Build via the hosted Beringio MCP server at beringio.com/mcp: a shared hub for teams where everyone works in their own AI. Check and save the team's decisions, look up the glossary, read and post in the hub chat, work with the board. Sign in with your Beringio account on first connect.",
+  "author": {
+    "name": "Beringio",
+    "email": "hello@kiberberik.link",
+    "url": "https://beringio.com"
+  },
+  "homepage": "https://beringio.com",
+  "repository": "https://github.com/beringio/beringio-plugin",
+  "license": "MIT",
+  "keywords": [
+    "beringio",
+    "beringio mcp",
+    "beringio hub"
+  ],
+  "logo": "assets/logo.png",
+  "mcpServers": "./mcp.json"
+}

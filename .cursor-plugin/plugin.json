@@ -1,14 +1,14 @@
 {
   "name": "beringio",
   "displayName": "Beringio",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A shared hub for teams where everyone works in their own AI: the team's decisions and glossary, a chat, a board, calls and apps.",
   "author": {
     "name": "Beringio",
     "email": "hello@kiberberik.link"
   },
   "homepage": "https://beringio.com",
-  "repository": "https://github.com/kiberberik/beringio-plugin",
+  "repository": "https://github.com/beringio/beringio-plugin",
   "license": "MIT",
   "keywords": [
     "beringio",

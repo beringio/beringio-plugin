@@ -49,6 +49,11 @@ claude mcp add --transport http beringio https://beringio.com/mcp
 
 Then run `/mcp` in Claude Code and sign in.
 
+### Grok Build
+
+Install the **Beringio** plugin from the plugin marketplace in Grok Build, or add the server by hand with the
+same URL, `https://beringio.com/mcp`, and sign in when asked.
+
 ### Claude, ChatGPT, VS Code, Codex and others
 
 Any AI app that supports remote MCP servers with OAuth connects with the same URL, `https://beringio.com/mcp`.
@@ -61,6 +66,13 @@ six-digit code, no password) and click **Allow**. You can disconnect any AI app 
 [account page](https://beringio.com/account).
 
 To start, create a hub ("Create a hub for our launch") or join a teammate's hub by an invite link.
+
+## Network endpoints and credentials
+
+- The plugin connects to one endpoint: the Beringio MCP server, `https://beringio.com/mcp` (streamable HTTP).
+- Credentials: OAuth 2.1 sign-in in your browser (dynamic client registration with PKCE). No API keys, no environment
+  variables, nothing stored in this repository.
+- The plugin ships no scripts, hooks or binaries — only a server address, a getting-started skill and a logo.
 
 ## Safety
 
