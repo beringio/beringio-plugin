@@ -33,10 +33,10 @@ Suggest two or three of these, phrased for the user's own project:
 - "What did the team decide about pricing?" uses `get_context`.
 - "Save that we launch on March 3 as a team decision" uses `save_decision`; the hub checks it against earlier
   decisions and reports conflicts.
-- "What does MVP mean in our team?" uses `get_glossary`.
+- "What does MVP mean in our team?" uses `get_context`.
 - "Open our hub" uses `open_hub` and shows the chat, board, call, apps and context in the conversation.
 
-`get_started` returns the full overview of what Beringio can do, with the user's hubs.
+`list_hubs` with `about: true` returns the full overview of what Beringio can do, with the user's hubs.
 
 ## Rules to follow
 

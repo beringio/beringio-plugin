@@ -17,6 +17,8 @@ This repository is the Beringio plugin: it connects your AI to the hosted Bering
 - **Check before you build** — "What did the team decide about pricing?"
 - **Save decisions** — "Save that we launch on March 3 as a team decision." The hub checks every new decision against
   earlier ones and reports conflicts.
+- **Recap a call** — "What did we decide on yesterday's call?" Recorded calls get a transcript, a summary and the
+  decisions proposed in them, which the participants confirm.
 - **Speak the team's language** — "What does MVP mean in our team?"
 - **Work with the chat and the board** — read the team chat and files, post a message, add sticky notes, arrange ideas.
 - **Open the hub** — in clients that support MCP Apps the hub opens right in the conversation; elsewhere you get a link.

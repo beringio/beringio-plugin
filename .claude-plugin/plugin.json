@@ -1,10 +1,10 @@
 {
   "name": "beringio",
-  "version": "1.0.1",
-  "description": "A shared hub for teams where everyone works in their own AI: the team's decisions and glossary, a chat, a board, calls and apps.",
+  "version": "1.0.2",
+  "description": "Shared team context for teams where everyone works in their own AI: the team's decisions and glossary, a chat, a board, calls and apps. Check what the team decided before you start, catch up on what changed, and save decisions; the hub flags when a new one conflicts with an earlier one. Recorded calls get a transcript, a summary and the decisions proposed in them, which the participants confirm.",
   "author": {
     "name": "Beringio",
-    "email": "hello@kiberberik.link",
+    "email": "support@beringio.com",
     "url": "https://beringio.com"
   },
   "homepage": "https://beringio.com",
@@ -13,12 +13,17 @@
   "keywords": [
     "beringio",
     "mcp",
-    "team",
-    "collaboration",
-    "decisions",
-    "glossary",
-    "chat",
-    "whiteboard"
+    "shared team context",
+    "shared context across ais",
+    "multi-ai team",
+    "team memory",
+    "team decisions",
+    "decision log",
+    "decision conflicts",
+    "meeting decisions",
+    "team glossary",
+    "project context",
+    "agents.md"
   ],
   "mcpServers": "./mcp.json"
 }

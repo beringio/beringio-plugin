@@ -1,10 +1,10 @@
 {
   "name": "beringio",
-  "version": "1.0.1",
-  "description": "Beringio for Grok Build via the hosted Beringio MCP server at beringio.com/mcp: a shared hub for teams where everyone works in their own AI. Check and save the team's decisions, look up the glossary, read and post in the hub chat, work with the board. Sign in with your Beringio account on first connect.",
+  "version": "1.0.2",
+  "description": "Beringio for Grok Build via the hosted Beringio MCP server at beringio.com/mcp: shared team context for teams where everyone works in their own AI. Check what your team decided before you build, catch up on what changed, save decisions (the hub flags conflicts with earlier ones), look up the team glossary, recap recorded team calls, read and post in the hub chat, and work with the shared board. Sign in with your Beringio account on first connect.",
   "author": {
     "name": "Beringio",
-    "email": "hello@kiberberik.link",
+    "email": "support@beringio.com",
     "url": "https://beringio.com"
   },
   "homepage": "https://beringio.com",
@@ -13,7 +13,8 @@
   "keywords": [
     "beringio",
     "beringio mcp",
-    "beringio hub"
+    "beringio hub",
+    "beringio decisions"
   ],
   "logo": "assets/logo.png",
   "mcpServers": "./mcp.json"
